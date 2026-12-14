@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #183153;
+}
+
+.bank {
+    max-width: 520px;
+    margin: auto;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 12px;
+    border: 1px solid #9caabb;
+    border-radius: 6px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2457a7;
+    color: white;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
